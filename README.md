@@ -2,7 +2,7 @@
 
 A dark Omarchy theme. A violet night, jade green plastic and one oilskin yellow.
 
-![A lighthouse sweeps a violet beam over a dark sea and green roofs, with the palette card and a small system monitor in deep violet and yellow](preview.png)
+![A lighthouse sweeps a violet beam over a dark sea and green roofs, with a small Terminal Delight window, the palette card and a system monitor in deep violet and yellow](preview.png)
 
 ## Install
 

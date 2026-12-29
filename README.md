@@ -4,6 +4,10 @@ A dark Omarchy theme. A violet night, jade green plastic and one oilskin yellow.
 
 ![A lighthouse sweeps a violet beam over a dark sea and green roofs, with a small Terminal Delight window, the palette card and a system monitor in deep violet and yellow](preview.png)
 
+![The lighthouse beam sweeps over the sea and passes dark shapes in the water](https://raw.githubusercontent.com/parker-brown-family/omarchy-sunken-theme/26a4d9f9ad245848fa85184f032c9e44ceec0f2a/film-1.webp)
+
+The lighthouse opens with this film: the beam sweeps over the sea. Watch the water.
+
 ## Install
 
 ```
